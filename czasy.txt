@@ -1,0 +1,3 @@
+[2025-11-20 20:09] Sesja trwała: 1minut
+[2025-11-20 20:12] Sesja trwała: 0 minute/t/y
+[2025-11-20 20:15] Sesja trwała: 1 minute/t/y
